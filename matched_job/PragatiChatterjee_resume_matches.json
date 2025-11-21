@@ -1,0 +1,92 @@
+[
+    {
+        "match_score": 0.3736284551776421,
+        "job_details": {
+            "company": "Power Grid Corporation of India Limited",
+            "job description": "IT Helpdesk Trainee (Substation). 12-month on-site role. Provide basic IT support to substation staff. Manage local hardware and network issues.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Itanagar,  Arunachal Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3725914741345331,
+        "job_details": {
+            "company": "Power Grid Corporation of India Limited",
+            "job description": "IT Helpdesk Trainee (Substation). 12-month on-site role. Provide basic IT support to substation staff. Manage local hardware and network issues.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Raipur,  Chhattisgarh"
+        }
+    },
+    {
+        "match_score": 0.36368016921012447,
+        "job_details": {
+            "company": "Power Grid Corporation of India Limited",
+            "job description": "IT Helpdesk Trainee (Regional HQ). 12-month role providing basic IT support (PC,  printer,  network) to employees. Log and resolve tickets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age and income criteria.",
+            "location": "Shillong,  Meghalaya"
+        }
+    },
+    {
+        "match_score": 0.3605158105991369,
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "IT Helpdesk Trainee. 12-month role at a field office. Provide basic IT support (hardware,  software,  network) to employees. Log and resolve tickets.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    },
+    {
+        "match_score": 0.3587490806523296,
+        "job_details": {
+            "company": "Power Grid Corporation of India Limited",
+            "job description": "IT Helpdesk Trainee (Substation). 12-month on-site role. Provide basic IT support to substation staff. Manage local hardware and network issues.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Silchar,  Assam"
+        }
+    },
+    {
+        "match_score": 0.35577209734706416,
+        "job_details": {
+            "company": "Power Grid Corporation of India Limited",
+            "job description": "IT Helpdesk Trainee (Substation). 12-month on-site role. Provide basic IT support to substation staff. Manage local hardware and network issues.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhopal,  Madhya Pradesh"
+        }
+    },
+    {
+        "match_score": 0.35522262821918027,
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "Electrical Maintenance Trainee. 12-month hands-on role. Assist electricians in maintaining electrical systems at field installations.",
+            "required qualification": "Diploma in Electrical Engineering (EEE). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    },
+    {
+        "match_score": 0.3547833121212873,
+        "job_details": {
+            "company": "Infosys Limited",
+            "job description": "Data Entry Operations Trainee (BPO). 12-month back-office role. Perform high-volume data entry for a client process,  ensure accuracy,  and meet daily targets.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Good typing speed and attention to detail required. Must meet PMIS eligibility.",
+            "location": "Jaipur,  Rajasthan"
+        }
+    },
+    {
+        "match_score": 0.3494471563019963,
+        "job_details": {
+            "company": "Power Grid Corporation of India Limited",
+            "job description": "Substation Maintenance Trainee (Electrical). Learn high-voltage substation operations,  assist in equipment maintenance,  and support safety and testing procedures.",
+            "required qualification": "Diploma in Electrical Engineering (EEE). Must meet PMIS age (21-24) and income (<8L) criteria. Not from IIT.",
+            "location": "Gurugram,  Haryana"
+        }
+    },
+    {
+        "match_score": 0.34505210396069425,
+        "job_details": {
+            "company": "Oil and Natural Gas Corporation Limited",
+            "job description": "Electrical Maintenance Trainee. 12-month hands-on role at a production installation. Assist electricians in maintaining motors,  panels,  and lighting.",
+            "required qualification": "Diploma in Electrical Engineering (EEE). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Rajahmundry,  Andhra Pradesh"
+        }
+    }
+]

@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.3550415487248151,
+        "breakdown": {
+            "pos_score": 0.3735994842676984,
+            "loc_score": 0.3366037878552457,
+            "skill_score": 0.3363033511719608
+        },
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "IT Helpdesk Trainee. 12-month role at a field office. Provide basic IT support (hardware,  software,  network) to employees. Log and resolve tickets.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    },
+    {
+        "match_score": 0.3544057248059909,
+        "breakdown": {
+            "pos_score": 0.3785054237122129,
+            "loc_score": 0.3766423336259754,
+            "skill_score": 0.2608015643104591
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.35204238168631585,
+        "breakdown": {
+            "pos_score": 0.3573947219028315,
+            "loc_score": 0.3937491220721857,
+            "skill_score": 0.27610142056622217
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Voice). 12-month role providing technical support to customers via phone. Troubleshoot hardware/software issues.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3442560382945458,
+        "breakdown": {
+            "pos_score": 0.3207112935762952,
+            "loc_score": 0.378146403059776,
+            "skill_score": 0.3522823529423271
+        },
+        "job_details": {
+            "company": "Power Grid Corporation of India Limited",
+            "job description": "IT Helpdesk Trainee (Substation). 12-month on-site role. Provide basic IT support to substation staff. Manage local hardware and network issues.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Itanagar,  Arunachal Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3395402743545537,
+        "breakdown": {
+            "pos_score": 0.3776901766202026,
+            "loc_score": 0.3439412831092859,
+            "skill_score": 0.237564005558333
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Network Trainee (Internal IT). 12-month role supporting the internal IT team. Assist with LAN/WAN troubleshooting,  managing network assets,  and cabling.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.33875410662444067,
+        "breakdown": {
+            "pos_score": 0.3801461845226065,
+            "loc_score": 0.3155479188106777,
+            "skill_score": 0.2700831935996706
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.33875410662444067,
+        "breakdown": {
+            "pos_score": 0.3801461845226065,
+            "loc_score": 0.3155479188106777,
+            "skill_score": 0.2700831935996706
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3363504395408583,
+        "breakdown": {
+            "pos_score": 0.35905678226018517,
+            "loc_score": 0.33346572455155554,
+            "skill_score": 0.2839116552264952
+        },
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "Mechanical Maintenance Trainee. 12-month hands-on role at a field installation. Assist in maintenance of pumps,  compressors,  and engines.",
+            "required qualification": "ITI (Fitter/Mechanic) or Diploma in Mechanical Engineering. Must meet PMIS age and income criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    },
+    {
+        "match_score": 0.3362642233630802,
+        "breakdown": {
+            "pos_score": 0.37520075380788154,
+            "loc_score": 0.32382560553198797,
+            "skill_score": 0.2575808239977154
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.33582471904409894,
+        "breakdown": {
+            "pos_score": 0.3700965771381834,
+            "loc_score": 0.32226892271338753,
+            "skill_score": 0.270478768304955
+        },
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "Field Operations Trainee (Mechanical). Assist maintenance teams at on-shore oil/gas installations. Learn equipment repair,  safety protocols,  and operational logging.",
+            "required qualification": "Diploma in Mechanical Engineering or ITI (Fitter). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    }
+]

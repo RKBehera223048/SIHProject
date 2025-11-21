@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.3475994007414832,
+        "breakdown": {
+            "pos": 0.3997068161736539,
+            "loc": 0.29479603249352493,
+            "skill": 0.29653591453299405
+        },
+        "job_details": {
+            "company": "Cognizant Technology Solutions",
+            "job description": "IT Recruitment Support Trainee. Provide administrative support to the talent acquisition team. Learn to source candidates,  schedule interviews,  and manage applicant data.",
+            "required qualification": "BBA (HR) or B.A. (Psychology/English) graduate (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.34228408716099473,
+        "breakdown": {
+            "pos": 0.3547147680877192,
+            "loc": 0.376642328201619,
+            "skill": 0.25967002328324706
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.33713123423516134,
+        "breakdown": {
+            "pos": 0.39076131704827816,
+            "loc": 0.304670952884567,
+            "skill": 0.2517464492282605
+        },
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "E-commerce Warehouse Trainee. 12-month role in a fulfillment center (JioMart). Learn inbound/outbound logistics,  order picking/packing,  and inventory software.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.3257704086453831,
+        "breakdown": {
+            "pos": 0.3776115056242648,
+            "loc": 0.2651729423748092,
+            "skill": 0.2870638656040396
+        },
+        "job_details": {
+            "company": "Larsen and Toubro Limited",
+            "job description": "HR Trainee (Site Admin). 12-month role at a large project site. Assist with worker time-keeping,  payroll data collection,  and managing site administration.",
+            "required qualification": "BBA (HR) or B.A. (any discipline) graduate (non-premier). Must meet PMIS age and income criteria.",
+            "location": "Ahmedabad,  Gujarat"
+        }
+    },
+    {
+        "match_score": 0.32545627163936136,
+        "breakdown": {
+            "pos": 0.37707029065651504,
+            "loc": 0.3029091923830542,
+            "skill": 0.23024184298093806
+        },
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Customer Service Trainee (Reliance Digital). 12-month store-based role. Learn product features,  assist customers,  and manage stock in the electronics store.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Interest in technology required. Must meet PMIS eligibility.",
+            "location": "Kolkata,  West Bengal"
+        }
+    },
+    {
+        "match_score": 0.32372701219362543,
+        "breakdown": {
+            "pos": 0.35898391304961874,
+            "loc": 0.31554791539056704,
+            "skill": 0.2478534052582297
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.32352097818990116,
+        "breakdown": {
+            "pos": 0.36696711288209893,
+            "loc": 0.30688904211422113,
+            "skill": 0.23985354557292665
+        },
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Visual Merchandising Trainee (Reliance Trends). 12-month store-based role. Learn to implement window displays,  manage in-store signage,  and maintain store aesthetics.",
+            "required qualification": "Class 12 Pass. Creative aptitude required. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.3227517935578625,
+        "breakdown": {
+            "pos": 0.3757885788572415,
+            "loc": 0.2542000392882017,
+            "skill": 0.2929874617139063
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.32207765795759713,
+        "breakdown": {
+            "pos": 0.37594794234336193,
+            "loc": 0.2907299353468185,
+            "skill": 0.23442353090935314
+        },
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Customer Service Trainee (Reliance Digital). 12-month store-based role. Learn product features,  assist customers,  and manage stock in the electronics store.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Interest in technology required. Must meet PMIS eligibility.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.32173524526372266,
+        "breakdown": {
+            "pos": 0.3685062975007216,
+            "loc": 0.28157068416724196,
+            "skill": 0.26505445631594626
+        },
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Customer Service Trainee (JioMart). 12-month role handling customer queries (phone/email) for e-commerce operations. Resolve delivery and order issues.",
+            "required qualification": "B.A. or B.Com graduate (non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Thane,  Maharashtra"
+        }
+    }
+]

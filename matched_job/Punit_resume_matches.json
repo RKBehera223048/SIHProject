@@ -1,0 +1,92 @@
+[
+    {
+        "match_score": 0.42971436864353196,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Infrastructure Trainee. Learn to provide basic support for network systems,  assist in server monitoring,  and manage IT asset inventory.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria. Not from IIT/NIT.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.42507995991516556,
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.4248949375074724,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.4211196289635254,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Nagpur,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.42067897640335317,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.41370131482969,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.4095657272761228,
+        "job_details": {
+            "company": "Cognizant Technology Solutions",
+            "job description": "IT Recruitment Support Trainee. Provide administrative support to the talent acquisition team. Learn to source candidates,  schedule interviews,  and manage applicant data.",
+            "required qualification": "BBA (HR) or B.A. (Psychology/English) graduate (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.40789011690464916,
+        "job_details": {
+            "company": "Steel Authority of India Limited",
+            "job description": "Instrumentation Trainee. 12-month hands-on role. Assist technicians in maintaining and calibrating sensors and control loops in the steel plant.",
+            "required qualification": "Diploma in Instrumentation Engineering (EIE). Must meet PMIS age and income criteria.",
+            "location": "Durgapur,  West Bengal"
+        }
+    },
+    {
+        "match_score": 0.40299781989313804,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.40299781989313804,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    }
+]

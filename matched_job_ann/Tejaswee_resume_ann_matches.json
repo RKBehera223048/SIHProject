@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.4118259155643571,
+        "breakdown": {
+            "pos": 0.5042366229952542,
+            "loc": 0.36891207172841195,
+            "skill": 0.24516991274103228
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Chandigarh,  Punjab"
+        }
+    },
+    {
+        "match_score": 0.4029789938829128,
+        "breakdown": {
+            "pos": 0.49437490969074105,
+            "loc": 0.34245647101917887,
+            "skill": 0.26527298865894317
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.4029789938829128,
+        "breakdown": {
+            "pos": 0.49437490969074105,
+            "loc": 0.34245647101917887,
+            "skill": 0.26527298865894317
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3980738052651457,
+        "breakdown": {
+            "pos": 0.5096318571779292,
+            "loc": 0.31698118592079777,
+            "skill": 0.2408176044997087
+        },
+        "job_details": {
+            "company": "Hindustan Petroleum Corporation Limited",
+            "job description": "Refinery Maintenance Trainee (Instrumentation). 12-month hands-on role. Assist technicians in calibrating,  testing,  and maintaining process control instruments.",
+            "required qualification": "Diploma in Instrumentation/Electronics Engineering (EIE/ECE). Must meet PMIS age and income criteria.",
+            "location": "Mumbai,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3978442074897159,
+        "breakdown": {
+            "pos": 0.49963877001331547,
+            "loc": 0.32705081491775423,
+            "skill": 0.24954789003865943
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.38860599407574514,
+        "breakdown": {
+            "pos": 0.5242721132210598,
+            "loc": 0.2689710365636086,
+            "skill": 0.22889313248066323
+        },
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Customer Service Trainee (Reliance Digital). 12-month role in an electronics store. Learn product features,  assist customers,  and manage stock.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Interest in technology required. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.375749877224131,
+        "breakdown": {
+            "pos": 0.49594251968128483,
+            "loc": 0.2804164998039581,
+            "skill": 0.2182683372115057
+        },
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "Mechanical Maintenance Trainee. 12-month hands-on role. Assist in maintenance of pumps,  compressors,  and engines at a field installation.",
+            "required qualification": "ITI (Fitter/Mechanic) or Diploma in Mechanical Engineering. Must meet PMIS age and income criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    },
+    {
+        "match_score": 0.375749877224131,
+        "breakdown": {
+            "pos": 0.49594251968128483,
+            "loc": 0.2804164998039581,
+            "skill": 0.2182683372115057
+        },
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "Mechanical Maintenance Trainee. 12-month hands-on role. Assist in maintenance of pumps,  compressors,  and engines at a field installation.",
+            "required qualification": "ITI (Fitter/Mechanic) or Diploma in Mechanical Engineering. Must meet PMIS age and income criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    },
+    {
+        "match_score": 0.37556383089860246,
+        "breakdown": {
+            "pos": 0.43626851029768965,
+            "loc": 0.3534093310354061,
+            "skill": 0.257033882195679
+        },
+        "job_details": {
+            "company": "UltraTech Cement Limited",
+            "job description": "Logistics Trainee (Warehouse). 12-month role managing inventory of spare parts and materials at the plant stores.",
+            "required qualification": "B.Com (Logistics) or Diploma in Materials Management. Must meet PMIS age and income criteria.",
+            "location": "Chandrapur,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3748530555746404,
+        "breakdown": {
+            "pos": 0.4980579417275244,
+            "loc": 0.2706074808681691,
+            "skill": 0.2232092022521372
+        },
+        "job_details": {
+            "company": "Oil and Natural Gas Corporation Limited",
+            "job description": "On-site Operations Trainee. A 12-month field-based role. Assist field engineers with equipment monitoring,  data logging,  and adherence to site safety protocols.",
+            "required qualification": "Diploma in Petroleum/Mechanical Engineering or B.Sc (Geology/Physics). Must meet PMIS age (21-24) and income (<8L) criteria. Not from IIT.",
+            "location": "Jorhat,  Assam"
+        }
+    }
+]

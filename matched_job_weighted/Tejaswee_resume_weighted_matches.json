@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.42112197907981586,
+        "breakdown": {
+            "pos_score": 0.5042366097722846,
+            "loc_score": 0.36891206112764463,
+            "skill_score": 0.29165027927690107
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Chandigarh,  Punjab"
+        }
+    },
+    {
+        "match_score": 0.41981562209712275,
+        "breakdown": {
+            "pos_score": 0.5040684830142335,
+            "loc_score": 0.377769294135926,
+            "skill_score": 0.27225296174614116
+        },
+        "job_details": {
+            "company": "IndusInd Bank Ltd",
+            "job description": "Branch Operations Trainee. 12-month customer-facing role. Handle queries,  assist with deposits/withdrawals,  and explain banking products.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Ahmedabad,  Gujarat"
+        }
+    },
+    {
+        "match_score": 0.4192110624150209,
+        "breakdown": {
+            "pos_score": 0.49869375737484967,
+            "loc_score": 0.3832220416885271,
+            "skill_score": 0.2744878561051897
+        },
+        "job_details": {
+            "company": "IndusInd Bank Ltd",
+            "job description": "Branch Operations Trainee. 12-month customer-facing role. Handle queries,  assist with deposits/withdrawals,  and explain banking products.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Chandigarh,  Punjab"
+        }
+    },
+    {
+        "match_score": 0.41797056986537334,
+        "breakdown": {
+            "pos_score": 0.5096318429911456,
+            "loc_score": 0.31698117746884874,
+            "skill_score": 0.3403014756457296
+        },
+        "job_details": {
+            "company": "Hindustan Petroleum Corporation Limited",
+            "job description": "Refinery Maintenance Trainee (Instrumentation). 12-month hands-on role. Assist technicians in calibrating,  testing,  and maintaining process control instruments.",
+            "required qualification": "Diploma in Instrumentation/Electronics Engineering (EIE/ECE). Must meet PMIS age and income criteria.",
+            "location": "Mumbai,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.41619229239594335,
+        "breakdown": {
+            "pos_score": 0.5219379102503191,
+            "loc_score": 0.3408913698478141,
+            "skill_score": 0.26477963158219786
+        },
+        "job_details": {
+            "company": "IndusInd Bank Ltd",
+            "job description": "Customer Service Trainee (Branch). 12-month customer-facing role. Handle queries,  assist with deposits/withdrawals,  and explain banking products.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Good communication skills. Must meet PMIS eligibility.",
+            "location": "New Delhi,  Delhi"
+        }
+    },
+    {
+        "match_score": 0.4121444066692412,
+        "breakdown": {
+            "pos_score": 0.4899567807923988,
+            "loc_score": 0.36485935132623654,
+            "skill_score": 0.2885410543758539
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Kolkata,  West Bengal"
+        }
+    },
+    {
+        "match_score": 0.4110581660172208,
+        "breakdown": {
+            "pos_score": 0.494374896670203,
+            "loc_score": 0.3424564609202824,
+            "skill_score": 0.3056688970301726
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.4110581660172208,
+        "breakdown": {
+            "pos_score": 0.494374896670203,
+            "loc_score": 0.3424564609202824,
+            "skill_score": 0.3056688970301726
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.4101002767000495,
+        "breakdown": {
+            "pos_score": 0.512032952082275,
+            "loc_score": 0.3042330878509871,
+            "skill_score": 0.31406937151807945
+        },
+        "job_details": {
+            "company": "Steel Authority of India Limited",
+            "job description": "Mechanical Maintenance Trainee (Workshop). 12-month role in the central workshop. Learn machining,  fitting,  and fabrication to support plant maintenance.",
+            "required qualification": "ITI (Fitter/Machinist) or Diploma in Mechanical Engineering. Must meet PMIS age and income criteria.",
+            "location": "Bhilai,  Chhattisgarh"
+        }
+    },
+    {
+        "match_score": 0.40859419152647586,
+        "breakdown": {
+            "pos_score": 0.5134197747019917,
+            "loc_score": 0.3378347046387588,
+            "skill_score": 0.25266946391926165
+        },
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Stock Management Trainee (Warehouse). 12-month role in a grocery fulfillment center. Learn inventory receiving,  storage,  and dispatch operations. Use handheld scanners.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Gurugram,  Haryana"
+        }
+    }
+]

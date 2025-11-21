@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.353907923040874,
+        "breakdown": {
+            "pos": 0.40943783473823236,
+            "loc": 0.376642328201619,
+            "skill": 0.18098153605636041
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.35001800386186066,
+        "breakdown": {
+            "pos": 0.4305561322083109,
+            "loc": 0.29479603249352493,
+            "skill": 0.23150564004823887
+        },
+        "job_details": {
+            "company": "Cognizant Technology Solutions",
+            "job description": "IT Recruitment Support Trainee. Provide administrative support to the talent acquisition team. Learn to source candidates,  schedule interviews,  and manage applicant data.",
+            "required qualification": "BBA (HR) or B.A. (Psychology/English) graduate (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.3317275591215918,
+        "breakdown": {
+            "pos": 0.4192858129541345,
+            "loc": 0.2542000392882017,
+            "skill": 0.22912320429032013
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.3292298015113967,
+        "breakdown": {
+            "pos": 0.42513801899363785,
+            "loc": 0.23886765980061056,
+            "skill": 0.22500247037197302
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.3287147312253534,
+        "breakdown": {
+            "pos": 0.41686111585345637,
+            "loc": 0.2832191840377743,
+            "skill": 0.17659209043646462
+        },
+        "job_details": {
+            "company": "Oil and Natural Gas Corporation Limited",
+            "job description": "Administrative Support Trainee. 12-month office role supporting a regional office. Assist in file management,  data entry,  and procurement documentation.",
+            "required qualification": "B.A. or B.Com graduate (non-premier institute). Basic computer skills required. Must meet PMIS age and income criteria.",
+            "location": "Dehradun,  Uttarakhand"
+        }
+    },
+    {
+        "match_score": 0.3240498618973219,
+        "breakdown": {
+            "pos": 0.42124891546979293,
+            "loc": 0.22229719288640876,
+            "skill": 0.2336812314825139
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3227681242157347,
+        "breakdown": {
+            "pos": 0.35171865245416817,
+            "loc": 0.3476642400011669,
+            "skill": 0.21304762994150256
+        },
+        "job_details": {
+            "company": "ITC Limited",
+            "job description": "Operations Trainee (Food Production). 12-month hands-on role at a food plant (e.g.,  Sunfeast). Learn machine operations,  quality checks,  and packaging.",
+            "required qualification": "Diploma in Food Processing/Mechanical Engineering. Must meet PMIS age and income criteria.",
+            "location": "Haridwar,  Uttarakhand"
+        }
+    },
+    {
+        "match_score": 0.3174296438432551,
+        "breakdown": {
+            "pos": 0.40048077595632325,
+            "loc": 0.24059736602056583,
+            "skill": 0.22505023029461857
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Nagpur,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.31667242139666923,
+        "breakdown": {
+            "pos": 0.408636717091867,
+            "loc": 0.21736677927660603,
+            "skill": 0.2357201453387697
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Infrastructure Trainee. Learn to provide basic support for network systems,  assist in server monitoring,  and manage IT asset inventory.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria. Not from IIT/NIT.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.31590203828081653,
+        "breakdown": {
+            "pos": 0.38189643729438416,
+            "loc": 0.2651729423748092,
+            "skill": 0.2270096846059083
+        },
+        "job_details": {
+            "company": "Larsen and Toubro Limited",
+            "job description": "HR Trainee (Site Admin). 12-month role at a large project site. Assist with worker time-keeping,  payroll data collection,  and managing site administration.",
+            "required qualification": "BBA (HR) or B.A. (any discipline) graduate (non-premier). Must meet PMIS age and income criteria.",
+            "location": "Ahmedabad,  Gujarat"
+        }
+    }
+]

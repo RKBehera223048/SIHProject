@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.3980378933581885,
+        "breakdown": {
+            "pos_score": 0.4094378245239039,
+            "loc_score": 0.3766423336259754,
+            "skill_score": 0.4016314050422197
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.38537600327565447,
+        "breakdown": {
+            "pos_score": 0.43055612209414895,
+            "loc_score": 0.2947960368727203,
+            "skill_score": 0.40829565583381927
+        },
+        "job_details": {
+            "company": "Cognizant Technology Solutions",
+            "job description": "IT Recruitment Support Trainee. Provide administrative support to the talent acquisition team. Learn to source candidates,  schedule interviews,  and manage applicant data.",
+            "required qualification": "BBA (HR) or B.A. (Psychology/English) graduate (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.377413169589464,
+        "breakdown": {
+            "pos_score": 0.40926779895005466,
+            "loc_score": 0.3366037878552457,
+            "skill_score": 0.3589906687893148
+        },
+        "job_details": {
+            "company": "Oil India Limited",
+            "job description": "IT Helpdesk Trainee. 12-month role at a field office. Provide basic IT support (hardware,  software,  network) to employees. Log and resolve tickets.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Duliajan,  Assam"
+        }
+    },
+    {
+        "match_score": 0.3721219856169949,
+        "breakdown": {
+            "pos_score": 0.36492751270722446,
+            "loc_score": 0.3937491220721857,
+            "skill_score": 0.3576674632086348
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Voice). 12-month role providing technical support to customers via phone. Troubleshoot hardware/software issues.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3696073983829416,
+        "breakdown": {
+            "pos_score": 0.39293214436758944,
+            "loc_score": 0.3439412831092859,
+            "skill_score": 0.34979470633180554
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Network Trainee (Internal IT). 12-month role supporting the internal IT team. Assist with LAN/WAN troubleshooting,  managing network assets,  and cabling.",
+            "required qualification": "Diploma in Computer Science/IT. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.36621053634885714,
+        "breakdown": {
+            "pos_score": 0.4192858036267832,
+            "loc_score": 0.2542000417736617,
+            "skill_score": 0.4015381100168351
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.36614157051218804,
+        "breakdown": {
+            "pos_score": 0.4251380094733119,
+            "loc_score": 0.23886766217820138,
+            "skill_score": 0.4095613356103585
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.36582075920146845,
+        "breakdown": {
+            "pos_score": 0.35472223052845014,
+            "loc_score": 0.4160518680117206,
+            "skill_score": 0.31822041766863585
+        },
+        "job_details": {
+            "company": "ITC Limited",
+            "job description": "Agri-Business Trainee (E-Choupal). 12-month field role. Interact with farmers,  learn commodity procurement processes,  and support warehouse operations.",
+            "required qualification": "B.Sc (Agriculture) (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhopal,  Madhya Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3640965996324089,
+        "breakdown": {
+            "pos_score": 0.41071421200530694,
+            "loc_score": 0.2697691011688325,
+            "skill_score": 0.38904381639552826
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3640965996324089,
+        "breakdown": {
+            "pos_score": 0.41071421200530694,
+            "loc_score": 0.2697691011688325,
+            "skill_score": 0.38904381639552826
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    }
+]

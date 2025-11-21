@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.3865734417967118,
+        "breakdown": {
+            "pos": 0.378505428021443,
+            "loc": 0.440748056578678,
+            "skill": 0.3254815540619346
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.35622661345755435,
+        "breakdown": {
+            "pos": 0.4028170370432761,
+            "loc": 0.2778154538559856,
+            "skill": 0.3573672938956033
+        },
+        "job_details": {
+            "company": "Cognizant Technology Solutions",
+            "job description": "IT Recruitment Support Trainee. Provide administrative support to the talent acquisition team. Learn to source candidates,  schedule interviews,  and manage applicant data.",
+            "required qualification": "BBA (HR) or B.A. (Psychology/English) graduate (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.3543607438917806,
+        "breakdown": {
+            "pos": 0.3801461890322423,
+            "loc": 0.32833633315772776,
+            "skill": 0.328933747141706
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3543607438917806,
+        "breakdown": {
+            "pos": 0.3801461890322423,
+            "loc": 0.32833633315772776,
+            "skill": 0.328933747141706
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.34858481738796493,
+        "breakdown": {
+            "pos": 0.37520075838346106,
+            "loc": 0.32704944108084494,
+            "skill": 0.31434802935990463
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "Customer Support Trainee (Voice). 12-month role handling customer queries (voice) for a telecom client. Troubleshoot service issues.",
+            "required qualification": "B.A. or B.Sc (any discipline,  non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.34823105779476965,
+        "breakdown": {
+            "pos": 0.38897961269517134,
+            "loc": 0.32881670793862267,
+            "skill": 0.275481195327986
+        },
+        "job_details": {
+            "company": "IndusInd Bank Ltd",
+            "job description": "Operations Trainee (Back-Office). 12-month role processing customer requests (e.g.,  address change,  stop payment),  data entry,  and file management.",
+            "required qualification": "B.Com or B.A. graduate (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.34212555704653375,
+        "breakdown": {
+            "pos": 0.3552299950500539,
+            "loc": 0.3588677109249933,
+            "skill": 0.28425123122004403
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "HR Trainee (Admin). 12-month role supporting the HR team. Assist with employee records,  leave management,  and data entry.",
+            "required qualification": "BBA (HR) graduate (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.34212555704653375,
+        "breakdown": {
+            "pos": 0.3552299950500539,
+            "loc": 0.3588677109249933,
+            "skill": 0.28425123122004403
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "HR Trainee (Admin). 12-month role supporting the HR team. Assist with employee records,  leave management,  and data entry.",
+            "required qualification": "BBA (HR) graduate (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3412983243551931,
+        "breakdown": {
+            "pos": 0.3730897118371971,
+            "loc": 0.3299280275430499,
+            "skill": 0.2788753008683977
+        },
+        "job_details": {
+            "company": "IndusInd Bank Ltd",
+            "job description": "Branch Operations Trainee. 12-month customer-facing role. Handle queries,  assist with deposits/withdrawals,  and explain banking products.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Chandigarh,  Punjab"
+        }
+    },
+    {
+        "match_score": 0.3409401328390663,
+        "breakdown": {
+            "pos": 0.3421391869897227,
+            "loc": 0.32150898387845384,
+            "skill": 0.36708922090334395
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "GIS Mapping Trainee. 12-month role learning to digitize maps and update geographic data for telecom clients. Requires good computer skills.",
+            "required qualification": "B.A. or B.Sc (Geography/Geology) (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    }
+]

@@ -1,0 +1,142 @@
+[
+    {
+        "match_score": 0.3542233311837459,
+        "breakdown": {
+            "pos_score": 0.3878898300700194,
+            "loc_score": 0.30259938521114854,
+            "skill_score": 0.34749300292695784
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.34565566667802,
+        "breakdown": {
+            "pos_score": 0.38596519823301606,
+            "loc_score": 0.281491861323679,
+            "skill_score": 0.3411275458220414
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.3450879250625944,
+        "breakdown": {
+            "pos_score": 0.37688965475280495,
+            "loc_score": 0.3067925785735273,
+            "skill_score": 0.3230266205706685
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3450879250625944,
+        "breakdown": {
+            "pos_score": 0.37688965475280495,
+            "loc_score": 0.3067925785735273,
+            "skill_score": 0.3230266205706685
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Noida,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.34390108632832894,
+        "breakdown": {
+            "pos_score": 0.37150605173118334,
+            "loc_score": 0.2981802814248115,
+            "skill_score": 0.3434698801764692
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.3428086724524638,
+        "breakdown": {
+            "pos_score": 0.3578723153872341,
+            "loc_score": 0.3515623316029122,
+            "skill_score": 0.2920190763898657
+        },
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.3416262789795457,
+        "breakdown": {
+            "pos_score": 0.3888507161729319,
+            "loc_score": 0.25393530476050585,
+            "skill_score": 0.3551016473246401
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "Operations Support Trainee. 12-month back-office role. Support a business process,  perform data validation,  and prepare reports for a manager.",
+            "required qualification": "B.A. or B.Com graduate (non-premier institute). Good Excel skills required. Must meet PMIS eligibility.",
+            "location": "Chennai,  Tamil Nadu"
+        }
+    },
+    {
+        "match_score": 0.3403674261209572,
+        "breakdown": {
+            "pos_score": 0.38044351460610204,
+            "loc_score": 0.2728322483198289,
+            "skill_score": 0.3414799716097877
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "Operations Support Trainee. 12-month back-office role. Support a business process,  perform data validation,  and prepare reports for a manager.",
+            "required qualification": "B.A. or B.Com graduate (non-premier institute). Good Excel skills required. Must meet PMIS eligibility.",
+            "location": "Lucknow,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3403674261209572,
+        "breakdown": {
+            "pos_score": 0.38044351460610204,
+            "loc_score": 0.2728322483198289,
+            "skill_score": 0.3414799716097877
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "Operations Support Trainee. 12-month back-office role. Support a business process,  perform data validation,  and prepare reports for a manager.",
+            "required qualification": "B.A. or B.Com graduate (non-premier institute). Good Excel skills required. Must meet PMIS eligibility.",
+            "location": "Lucknow,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.3393254723229743,
+        "breakdown": {
+            "pos_score": 0.37482955906536913,
+            "loc_score": 0.263873289585454,
+            "skill_score": 0.36374352957326755
+        },
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "Operations Support Trainee. 12-month back-office role. Support a business process,  perform data validation,  and prepare reports for a manager.",
+            "required qualification": "B.A. or B.Com graduate (non-premier institute). Good Excel skills required. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    }
+]

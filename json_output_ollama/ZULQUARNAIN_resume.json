@@ -1,0 +1,6 @@
+{
+    "Position": "Web Developer",
+    "skills": "JavaScript, Python, C++, SQL, HTML, CSS, Solidity, TypeScript, React, React Native, Web3, Redux, Tailwind, Axios, Bootstrap, Mocha, Mongoose, Express, Node, Truffle, Hardhat",
+    "summary": "",
+    "work_experience": "June 2024 - Present\nSTAKESMEN Hyderabad, Telangana\n\u2014 Developed and maintained an interactive online learning platform named Dhrona, targeting Web and Android devices, increasing user engagement by 30%. \n\u2014 Designed and implemented over 50 API requests and corresponding routes, enhancing functionality and reducing response time by 25%. \n\u2014 Optimized app performance through caching (backend) and lazy loading (frontend), improving Google Lighthouse performance scores from 36 to 91 for desktop and 76 for mobile devices. \n\u2014 Led end-to-end testing and troubleshooting during the app\u2019s development phase, identifying and resolving 90% of critical bugs before release."
+}

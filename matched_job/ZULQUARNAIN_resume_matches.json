@@ -1,0 +1,92 @@
+[
+    {
+        "match_score": 0.295720134974652,
+        "job_details": {
+            "company": "Larsen and Toubro Limited",
+            "job description": "HR Trainee (Site Admin). 12-month role at a large project site. Assist with worker time-keeping,  payroll data collection,  and managing site administration.",
+            "required qualification": "BBA (HR) or B.A. (any discipline) graduate (non-premier). Must meet PMIS age and income criteria.",
+            "location": "Ahmedabad,  Gujarat"
+        }
+    },
+    {
+        "match_score": 0.2865944636429406,
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Customer Service Trainee (JioMart). 12-month role handling customer queries (phone/email) for e-commerce operations. Resolve delivery and order issues.",
+            "required qualification": "B.A. or B.Com graduate (non-premier). Good communication skills. Must meet PMIS eligibility.",
+            "location": "Thane,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.28198477079787254,
+        "job_details": {
+            "company": "Infosys Limited",
+            "job description": "Data Entry Operations Trainee (BPO). 12-month back-office role. Perform high-volume data entry for a client process,  ensure accuracy,  and meet daily targets.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Good typing speed and attention to detail required. Must meet PMIS eligibility.",
+            "location": "Jaipur,  Rajasthan"
+        }
+    },
+    {
+        "match_score": 0.2809189558992112,
+        "job_details": {
+            "company": "Cognizant Technology Solutions",
+            "job description": "IT Recruitment Support Trainee. Provide administrative support to the talent acquisition team. Learn to source candidates,  schedule interviews,  and manage applicant data.",
+            "required qualification": "BBA (HR) or B.A. (Psychology/English) graduate (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.28061834285855247,
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "E-commerce Warehouse Trainee. 12-month role in a fulfillment center (JioMart). Learn inbound/outbound logistics,  order picking/packing,  and inventory software.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bengaluru,  Karnataka"
+        }
+    },
+    {
+        "match_score": 0.27876394570338286,
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Visual Merchandising Trainee (Reliance Trends). 12-month store-based role. Learn to implement window displays,  manage in-store signage,  and maintain store aesthetics.",
+            "required qualification": "Class 12 Pass. Creative aptitude required. Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    },
+    {
+        "match_score": 0.2777061069964222,
+        "job_details": {
+            "company": "Reliance Retail Limited",
+            "job description": "Customer Service Trainee (Reliance Digital). 12-month role in an electronics store. Learn product features,  assist customers,  and manage stock.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Interest in technology required. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.2774320227446873,
+        "job_details": {
+            "company": "Tech Mahindra Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role supporting internal employees. Learn to troubleshoot hardware/software issues,  set up new user accounts,  and manage IT assets.",
+            "required qualification": "Diploma in Computer Science/IT or B.Sc (IT). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Bhubaneswar,  Odisha"
+        }
+    },
+    {
+        "match_score": 0.27537363076617505,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "Operations Support Trainee. 12-month back-office role. Support a business process,  perform data validation,  and prepare reports for a manager.",
+            "required qualification": "B.A. or B.Com graduate (non-premier institute). Good Excel skills required. Must meet PMIS eligibility.",
+            "location": "Pune,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.2712353282451789,
+        "job_details": {
+            "company": "HCL Technologies Limited",
+            "job description": "IT Helpdesk Trainee (Internal). 12-month role providing basic IT support to HCL employees. Handle password resets,  software installation.",
+            "required qualification": "B.Sc (IT) or BCA (non-premier institute). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Pune,  Maharashtra"
+        }
+    }
+]

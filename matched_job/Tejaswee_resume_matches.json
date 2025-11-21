@@ -1,0 +1,92 @@
+[
+    {
+        "match_score": 0.45254048421872956,
+        "job_details": {
+            "company": "Steel Authority of India Limited",
+            "job description": "Instrumentation Trainee. 12-month hands-on role. Assist technicians in maintaining and calibrating sensors and control loops in the steel plant.",
+            "required qualification": "Diploma in Instrumentation Engineering (EIE). Must meet PMIS age and income criteria.",
+            "location": "Durgapur,  West Bengal"
+        }
+    },
+    {
+        "match_score": 0.4358242798361483,
+        "job_details": {
+            "company": "Hindustan Petroleum Corporation Limited",
+            "job description": "Refinery Maintenance Trainee (Instrumentation). 12-month hands-on role. Assist technicians in calibrating,  testing,  and maintaining process control instruments.",
+            "required qualification": "Diploma in Instrumentation/Electronics Engineering (EIE/ECE). Must meet PMIS age and income criteria.",
+            "location": "Mumbai,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.4191057233813056,
+        "job_details": {
+            "company": "Tata Steel Limited",
+            "job description": "Instrumentation Maintenance Trainee. 12-month hands-on role. Assist technicians in calibrating,  testing,  and maintaining sensors and control systems in the plant.",
+            "required qualification": "ITI (Instrumentation) or Diploma in Instrumentation Engineering (EIE). Must meet PMIS age and income criteria.",
+            "location": "Jamshedpur,  Jharkhand"
+        }
+    },
+    {
+        "match_score": 0.41875635922989646,
+        "job_details": {
+            "company": "GAIL (India) Limited",
+            "job description": "Instrumentation Maintenance Trainee. 12-month hands-on role at a compressor station. Assist technicians in maintaining and calibrating field instruments.",
+            "required qualification": "Diploma in Instrumentation/Electronics Engineering (EIE/ECE). Must meet PMIS age and income criteria.",
+            "location": "Hazira,  Gujarat"
+        }
+    },
+    {
+        "match_score": 0.41875635922989646,
+        "job_details": {
+            "company": "GAIL (India) Limited",
+            "job description": "Instrumentation Maintenance Trainee. 12-month hands-on role at a compressor station. Assist technicians in maintaining and calibrating field instruments.",
+            "required qualification": "Diploma in Instrumentation/Electronics Engineering (EIE/ECE). Must meet PMIS age and income criteria.",
+            "location": "Hazira,  Gujarat"
+        }
+    },
+    {
+        "match_score": 0.41502789019085207,
+        "job_details": {
+            "company": "Infosys Limited",
+            "job description": "Data Entry Operations Trainee (BPO). 12-month back-office role. Perform high-volume data entry for a client process,  ensure accuracy,  and meet daily targets.",
+            "required qualification": "Class 12 Pass or B.A. (any discipline). Good typing speed and attention to detail required. Must meet PMIS eligibility.",
+            "location": "Jaipur,  Rajasthan"
+        }
+    },
+    {
+        "match_score": 0.4133964255683999,
+        "job_details": {
+            "company": "Oil and Natural Gas Corporation Limited",
+            "job description": "Instrumentation Trainee. 12-month hands-on role. Assist technicians in maintaining and calibrating field instruments (sensors,  transmitters) at a plant.",
+            "required qualification": "Diploma in Instrumentation Engineering (EIE). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Uran,  Maharashtra"
+        }
+    },
+    {
+        "match_score": 0.4130448178156801,
+        "job_details": {
+            "company": "GAIL (India) Limited",
+            "job description": "Instrumentation Maintenance Trainee. 12-month hands-on role at a compressor station. Assist technicians in maintaining and calibrating field instruments.",
+            "required qualification": "Diploma in Instrumentation/Electronics Engineering (EIE/ECE). Must meet PMIS age and income criteria.",
+            "location": "Pata,  Uttar Pradesh"
+        }
+    },
+    {
+        "match_score": 0.4113830235457841,
+        "job_details": {
+            "company": "Steel Authority of India Limited",
+            "job description": "Mechanical Maintenance Trainee (Workshop). 12-month role in the central workshop. Learn machining,  fitting,  and fabrication to support plant maintenance.",
+            "required qualification": "ITI (Fitter/Machinist) or Diploma in Mechanical Engineering. Must meet PMIS age and income criteria.",
+            "location": "Bhilai,  Chhattisgarh"
+        }
+    },
+    {
+        "match_score": 0.4098115385399272,
+        "job_details": {
+            "company": "Cognizant Technology Solutions",
+            "job description": "IT Recruitment Support Trainee. Provide administrative support to the talent acquisition team. Learn to source candidates,  schedule interviews,  and manage applicant data.",
+            "required qualification": "BBA (HR) or B.A. (Psychology/English) graduate (non-premier). Must meet PMIS age (21-24) and income (<8L) criteria.",
+            "location": "Hyderabad,  Telangana"
+        }
+    }
+]
